@@ -1,0 +1,6 @@
+name: garnet-signals
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Typed reactive values and deterministic invalidation for Garnet
+
